@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Become a Host KaribuStays</title>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>🇰🇪 KaribuStays</h1>
+        <nav>
+            <p>
+                <a href="index.html">Home</a> 
+                <a href="stays.html">Explore Stays</a>  
+                <a href="host.html"><strong>Become a Host</strong></a>
+            </p>
+        </nav>
+    </header>
+    <hr>
+
+    <!-- Main Content -->
+    <main>
+        <h2>List Your Kenyan Property</h2>
+        <p>Fill out the simple form below to sign up as a host on KaribuStays.</p>
+
+        <blockquote>
+            "Listing my cottage in Naivasha helped me turn my extra space into regular income!" - Mwangi, Host since 2025.
+        </blockquote>
+
+        <hr>
+
+        <!-- Host Form with 4 different input types -->
+        <form action="#" method="POST">
+            
+            <!-- 1. Input Type: Text -->
+            <p>
+                <label for="full-name">Your Full Name:</label><br>
+                <input type="text" id="full-name" name="fullName" required>
+            </p>
+
+            <!-- 2. Input Type: Email -->
+            <p>
+                <label for="email">Email Address:</label><br>
+                <input type="email" id="email" name="userEmail" required>
+            </p>
+
+            <!-- 3. Input Type: Number -->
+            <p>
+                <label for="price">Price per Night (Ksh):</label><br>
+                <input type="number" id="price" name="nightlyPrice" min="1000" required>
+            </p>
+
+            <!-- 4. Input Type: Date -->
+            <p>
+                <label for="start-date">When will it be ready for guests?:</label><br>
+                <input type="date" id="start-date" name="startDate" required>
+            </p>
+
+            <!-- Dropdown Select Menu -->
+            <p>
+                <label for="location">County / Region:</label><br>
+                <select id="location" name="propertyLocation">
+                    <option value="nairobi">Nairobi</option>
+                    <option value="mombasa">Mombasa/Kwale</option>
+                    <option value="nakuru">Nakuru/Naivasha</option>
+                    <option value="other">Other</option>
+                </select>
+            </p>
+
+            <!-- Textarea -->
+            <p>
+                <label for="details">Short description of your place:</label><br>
+                <textarea id="details" name="propertyDetails" rows="4" cols="30"></textarea>
+            </p>
+
+            <!-- Buttons -->
+            <p>
+                <button type="submit">Submit Registration</button>
+                <button type="reset">Reset Form</button>
+            </p>
+
+        </form>
+    </main>
+
+    <hr>
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2026 KaribuStays Kenya. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
